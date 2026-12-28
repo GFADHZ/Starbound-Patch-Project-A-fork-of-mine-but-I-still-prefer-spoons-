@@ -1,0 +1,7 @@
+[
+	{
+		"op": "replace",
+		"path": "/aliases/default.default",
+		"value": "default.off"
+	}
+]

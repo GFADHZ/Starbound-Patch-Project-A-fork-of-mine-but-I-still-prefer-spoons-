@@ -1,0 +1,7 @@
+[
+	{
+		"op": "add",
+		"path": "/sitCoverImage",
+		"value": "/objects/apex/apexarmchair/apexarmchaircover.png"
+	}
+]
